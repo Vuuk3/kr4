@@ -31,7 +31,7 @@ function Note({ id, text, deleteNote, saveNote }) {
   const [isEditing, setIsEditing] = useState(false);
   const [editText, setEditText] = useState(text);
   return (
-    <>
+    <div>
       {isEditing ? (
         <>
           <input
@@ -61,7 +61,7 @@ function Note({ id, text, deleteNote, saveNote }) {
           <DeleteNoteButton onButtonClick={deleteNote} />
         </>
       )}
-    </>
+    </div>
   );
 }
 
