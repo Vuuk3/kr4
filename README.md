@@ -1,12 +1,15 @@
-# React + Vite
+<img width="645" height="221" alt="image" src="https://github.com/user-attachments/assets/057d30c0-460d-4e8f-ad89-6e4b8b49a9d7" />
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Добавление заметки
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## Expanding the ESLint configuration
+<img width="654" height="252" alt="image" src="https://github.com/user-attachments/assets/0aa9f57b-f252-4622-8ed0-baf138a5cb24" />
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Чтение заметки
+
+
+
+<img width="664" height="269" alt="image" src="https://github.com/user-attachments/assets/34c2e017-a2be-4fad-a892-69ba05fc89cb" />
+
+Редактирование заметки
